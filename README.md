@@ -31,8 +31,8 @@ as cluster-02's was (O30); nothing here creates it.
 Checks only, on GitHub's own runners: each pull request and each push to `main` runs `tofu fmt` and
 `tofu validate`. CI has no secrets and no access to Cloudflare or the state.
 
-**Applies run from your laptop** with `stacks/cloudflare/tofu.sh`, until cluster-02's own runners
-exist (O169). Nothing that can change your Cloudflare account, or read the state, is ever in GitHub.
+**Applies run from your laptop** with `stacks/cloudflare/tofu.sh` (O169): cluster-02's own runners
+apply only `zindello-cluster/cluster-terraform` (spec: Delivery, "Where applies run"). Nothing that can change your Cloudflare account, or read the state, is ever in GitHub.
 
 ## Before the first apply (done 27 October 2026)
 
