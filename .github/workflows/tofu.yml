@@ -1,6 +1,6 @@
 # Checks only: formatting and validity, with no secrets and no access to Cloudflare or the state.
-# Applies run from the owner's laptop (stacks/cloudflare/tofu.sh) until cluster-02's own runners
-# exist (O169).
+# Applies run from the owner's laptop (stacks/cloudflare/tofu.sh; O169): cluster-02's own runners
+# apply only zindello-cluster/cluster-terraform.
 name: tofu
 
 on:
